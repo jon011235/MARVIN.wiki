@@ -16,7 +16,7 @@ endmodule
 ```
 input <name1>,                // Input
 input [x:y] <name2>, <name3>, // Multiple array "x downto y" inputs
-inout <name4>,                // Simultaneus in- and output
+inout reg <name4>,            // Simultaneus in- and output register
 output <name4>                // Output
 ```
 ## Registers / Wires
@@ -105,6 +105,17 @@ case (<expr>)
     <value2> : begin
         <code2>
     end
+    default : begin
+        <code3>
+    end
+endcase
+```
+```
+case (sel)
+    2'bxz : out = a;
+    2'bzx : out = b;
+    2'bxx : out = c;
+    default : out = 0;
 endcase
 ```
 #### Clock
