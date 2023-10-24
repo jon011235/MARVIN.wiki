@@ -20,3 +20,5 @@ output <name4>                // Output
 reg <name1>, <name2>; // Registers (Save Data at end of clock cycle)
 wire [x:y] <name3>;   // Wire "from x downto y" (Transmits data almost instantly)
 ```
+
+### 
