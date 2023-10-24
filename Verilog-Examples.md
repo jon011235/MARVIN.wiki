@@ -82,3 +82,7 @@ negedge clk // Falling edge o clock
 posedge rst // Rising edge of reset
 ```
 ## Assignments
+### Assign all indices
+```
+assign x = '1; // Assign all indexes to logical one
+```
