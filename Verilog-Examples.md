@@ -64,9 +64,11 @@ o17 O77 // Octal
 b10 b01 // Binary
 ```
 ### Length
+```
 32'd46      // 32 bit filled with decimal 46
 8'b10101010 // "10101010" in binary as 8 bit
 18'o777777  // 18 bits of ones from octal
+```
 
 ## Processes
 ### Always @
