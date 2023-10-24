@@ -27,8 +27,9 @@ reg a = 0;                   // With initial value this time (mostly for sim)
 ```
 ## Parameters
 ```
-parameter <type> <name>;           // Generic (in port definition)
-parameter <type> <name> = <value>; // Constant
+parameter <type> <name>;            // Generic (in port definition)
+parameter <type> <name> = <value>;  // Constant
+localparam <type> <name> = <value>; // Only inside module
 ```
 ## Instantionation
 ```
@@ -130,4 +131,19 @@ posedge rst // Rising edge of reset
 assign x = '1;        // Assign all indexes to logical one
 assign x = 25'd69;    // lol
 assign x = a ? b : c; // Best of them all: Assign a if b (condition) else assign c to x
+```
+## Package
+```
+package <name>
+    <parameters>
+    <functions?>
+    <types>
+endpackage
+```
+## Type
+```
+typedef logic [x:y] <name1>;             // Arrays
+typedef enum state {<e1>, <e2>} <name2>; // For united state machines
+typedef enum {<e1>, <e2>} <name3>;       // Not a state enum bruh
+typedef enum [x:y] {<e1>, <e2>} <name4>; // Enum with specified range
 ```
