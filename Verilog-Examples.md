@@ -19,13 +19,13 @@ output <name4>                // Output
 ```
 ## Registers / Wires
 ```
-reg <name1>, <name2>; // Registers (Save Data at end of clock cycle)
-wire [x:y] <name3>;   // Wire "from x downto y" (Transmits data almost instantly)
+reg <type> <name1>, <name2>; // Registers (Save Data at end of clock cycle)
+wire <type> [x:y] <name3>;   // Wire "from x downto y" (Transmits data almost instantly)
 ```
 ## Parameters
 ```
-parameter <name>;           // Generic (in port definition)
-parameter <name> = <value>; // Constant
+parameter <type> <name>;           // Generic (in port definition)
+parameter <type> <name> = <value>; // Constant
 ```
 ## Instantionation
 ```
@@ -68,6 +68,16 @@ b10 b01 // Binary
 32'd46      // 32 bit filled with decimal 46
 8'b10101010 // "10101010" in binary as 8 bit
 18'o777777  // 18 bits of ones from octal
+```
+
+### Types why is this a subcategory
+```
+// Can be interpreted by totally not stupid compiler that will produce untraceable errors
+real    // Obvious
+string  // Obvious
+time    // For simulations
+event   // I don't know
+integer // Why not in first place?
 ```
 
 ## Processes
