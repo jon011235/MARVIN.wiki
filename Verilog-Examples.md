@@ -1,7 +1,9 @@
 ## Module
 ```
-module <name>(
-    <ports/generics>
+module <name> #(
+    <parameters>
+)(
+    <ports>
 );
     <constant-parameters>
     <registers/wires>
@@ -21,6 +23,7 @@ output <name4>                // Output
 ```
 reg <type> <name1>, <name2>; // Registers (Save Data at end of clock cycle)
 wire <type> [x:y] <name3>;   // Wire "from x downto y" (Transmits data almost instantly)
+reg a = 0;                   // With initial value this time (mostly for sim)
 ```
 ## Parameters
 ```
