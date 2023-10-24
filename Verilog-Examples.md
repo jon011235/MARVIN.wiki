@@ -5,6 +5,9 @@ module <name>(
 );
     <constant-parameters>
     <registers/wires>
+    <instances>
+    <processes>
+    <assignents>
 endmodule
 ```
 
@@ -30,3 +33,6 @@ parameter <name> = <value>; // Constant
 
 ### Instantionation
 ```
+<module> <inst> #(
+    <parameters>
+)
