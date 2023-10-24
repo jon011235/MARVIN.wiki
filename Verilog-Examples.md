@@ -88,7 +88,7 @@ integer // Why not in first place?
 always @ (<condition>) <actions>
 ```
 ### Conditions
-#### if
+#### If
 ```
 if (<condition1>) begin
     <code1>
