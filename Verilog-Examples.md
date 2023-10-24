@@ -88,6 +88,26 @@ integer // Why not in first place?
 always @ (<condition>) <actions>
 ```
 ### Conditions
+#### if
+```
+if (<condition1>) begin
+    <code1>
+end else if (<condition>) begin
+end else begin
+end
+```
+#### Switch / Case
+```
+case (<expr>)
+    <value1> : begin
+        <code1>
+    end
+    <value2> : begin
+        <code2>
+    end
+endcase
+```
+#### Clock
 ```
 posedge clk // Rising edge of clock
 negedge clk // Falling edge o clock
