@@ -33,6 +33,17 @@ parameter <name> = <value>; // Constant
 
 ### Instantionation
 ```
-<module> <inst> #(
-    <parameters>
-)
+<module> #(
+    <parameter-ass1>,
+    <parameter-ass2>
+) <instance> (
+    <port-ass1>,
+    <port-ass2>
+);
+```
+
+### Assignments
+```
+.<port>(<connection/value>)
+.<parameter(<connection/value>)
+```
