@@ -69,5 +69,14 @@ b10 b01 // Binary
 18'o777777  // 18 bits of ones from octal
 
 ## Processes
-
+### Always @
+```
+always @ (<condition>) <actions>
+```
+### Conditions
+```
+posedge clk // Rising edge of clock
+negedge clk // Falling edge o clock
+posedge rst // Rising edge of reset
+```
 ## Assignments
