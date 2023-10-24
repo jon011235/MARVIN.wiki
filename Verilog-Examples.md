@@ -79,7 +79,6 @@ time    // For simulations
 event   // I don't know
 integer // Why not in first place?
 ```
-
 ## Processes
 ### Always @
 ```
@@ -94,5 +93,7 @@ posedge rst // Rising edge of reset
 ## Assignments
 ### Assign all indices
 ```
-assign x = '1'; // Assign all indexes to logical one
+assign x = '1;        // Assign all indexes to logical one
+assign x = 25'd69;    // lol
+assign x = a ? b : c; // Best of them all: Assign a if b (condition) else assign c to x
 ```
