@@ -157,6 +157,48 @@ typedef enum state {<e>} <name>; // For united states machines
 typedef enum {<e>} <name>;       // Not a state enum bruh
 typedef enum [x:y] {<e>} <name>; // Enum with specified range
 ```
+# Operators
+## Logical Operators
+```
+!  // Logical negation
+&& // Logical and
+|| // Logical or
+```
+## Arithmetic Operators
+```
++  // Addition
+-  // Subtraction
+*  // Multiplication
+/  // Division
+%  // Modulus
+** // Exponentiation
+```
+## Bitwise Operators
+```
+~  // Bitwise negation
+&  // Bitwise and
+~& // Bitwise nand
+|  // Bitwise or
+~| // Bitwise nor
+^  // Bitwise xor
+~^ // Bitwise xnor
+```
+## Assignment Operators
+```
+=  // Blocking asmt blocks access from other processes
+<= // Nonblocking asmt allows simultaneous access
+```
+## Comparative Operators
+```
+>   // Greater than
+>=  // Greater than or equal to
+<   // Smaller than
+<=  // Smaller than or equal to
+==  // Logical equality
+!=  // Logical equality
+=== // Case equality
+!== // Case inequality
+```
 # Packages
 ```
 package <name>
