@@ -32,3 +32,17 @@
 * **Vectors** [x:y] "from x downto y" (x >= y)
 ## Types
 * **Types** only if necessary
+# Folder structure (**alpha**)
+* Project
+    * src (saucecode)
+        * _tl-module_
+        * utils (utility modules (can be used anywhere), specialized modules 🠗)
+        * vga
+        * cpu
+            * cu
+            * alu
+        * ram
+        * usb
+    * qsys (Platform designer files)
+    * quartus (Quartus files)
+    * modelsim (Modelsim file)
