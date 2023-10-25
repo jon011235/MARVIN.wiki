@@ -1,3 +1,8 @@
+## File ending
+```
+.v  // Verilog 2001 standard
+.sv // SystemVerilog 2006 standard
+```
 ## Module
 ```
 module <name> #(
@@ -25,11 +30,11 @@ reg <type> <name1>, <name2>; // Registers (Save Data at end of clock cycle)
 wire <type> [x:y] <name3>;   // Wire "from x downto y" (Transmits data almost instantly)
 reg a = 0;                   // With initial value this time (mostly for sim)
 ```
-## Parameters
+## Parameters aka Generics & Constants
 ```
 parameter <type> <name>;            // Generic (in port definition)
 parameter <type> <name> = <value>;  // Constant
-localparam <type> <name> = <value>; // Only inside module
+localparam <type> <name> = <value>; // Constant inside module (can be computed from generics)
 ```
 ## Instantionation
 ```
@@ -46,21 +51,21 @@ localparam <type> <name> = <value>; // Only inside module
 .<port>(<connection/value>)
 .<parameter(<connection/value>)
 ```
-## Values
+## Logical values
 ```
 0 // Logical zero
 1 // Logical one
 x // Unknown/undefined
 z // What the actual f*ck
 ```
-## Types and actually useful values
+## Types (interpreted from values)
 ### Values and their types
 ```
 -7 46 123      // Integer
 1.3 0.2 3e-5   // Real
 "Hello kitty!" // String
 ```
-### Radix
+### Logical radix
 ```
 d46 D23 // Decimal
 hFA HAE // Hexadecimal
@@ -69,24 +74,30 @@ b10 b01 // Binary
 ```
 ### Length
 ```
-32'd46      // 32 bit filled with decimal 46
-8'b10101010 // "10101010" in binary as 8 bit
-18'o777777  // 18 bits of ones from octal
+32'd46      // 32 bit filled with (one!) decimal 46
+8'b10101010 // "10101010" in binary as 8 bit-value
+18'o777777  // 18 bits of ones from octal code
 ```
-
 ### Types why is this a subcategory
 ```
-// Can be interpreted by totally not stupid compiler that will produce untraceable errors
-real    // Obvious
-string  // Obvious
+// Can be interpreted by totally not stupid compiler that will totally not produce untraceable errors
+real    // Nocom
+string  // Nocom
 time    // For simulations
-event   // I don't know
-integer // Why not in first place?
+event   // Complex (probably represents change of value of sensitivity list connections or the sensitivity list itself)
+integer // Nocom
 ```
 ## Processes
 ### Always @
 ```
 always @ (<condition>) <actions>
+```
+### Intitial (Sim only!)
+```
+initial <stmt>
+initial begin
+    <stmts>
+end
 ```
 ### Conditions
 #### If
@@ -94,7 +105,9 @@ always @ (<condition>) <actions>
 if (<condition1>) begin
     <code1>
 end else if (<condition>) begin
+    <code2>
 end else begin
+    <code3>
 end
 ```
 #### Switch / Case
@@ -143,7 +156,7 @@ endpackage
 ## Type
 ```
 typedef logic [x:y] <name1>;             // Arrays
-typedef enum state {<e1>, <e2>} <name2>; // For united state machines
+typedef enum state {<e1>, <e2>} <name2>; // For united states machines
 typedef enum {<e1>, <e2>} <name3>;       // Not a state enum bruh
 typedef enum [x:y] {<e1>, <e2>} <name4>; // Enum with specified range
 ```
