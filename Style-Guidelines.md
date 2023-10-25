@@ -1,4 +1,13 @@
-# Coding Style
+# Header
+```
+/*
+    Project:    MARVIN
+    Sector:     RAM/VGA/CPU/USB/etc.
+    Entity:     
+    Descr.:     
+    Authors:    
+(barrier -> ?) ----- */
+```
 ## Code formatting
 ### Indentation
 * Syntactic **indentation**
