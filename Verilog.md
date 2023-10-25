@@ -154,6 +154,8 @@ real
 string
 time    // For simulations
 event   // Complex (probably represents change of value of sens list connections / sens list itself)
+int
+int []  // Dynamic size array for integer
 integer
 ```
 ## Custom Types
