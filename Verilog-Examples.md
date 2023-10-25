@@ -39,10 +39,11 @@ localparam <type> <name> = <value>; // Constant inside module (can be computed f
 ```
 ## Instantiation
 ```
+// Ports & params separated by ","
 <module> #(
-    <params> // sep by ","
+    <params>
 ) <instance> (
-    <ports>  // seq by ","
+    <ports>
 );
 ```
 ## Assignments
