@@ -167,7 +167,9 @@ typedef enum [x:y] {<e>} <name>; // Enum with specified range
 ## Arithmetic Operators
 ```
 +   // Addition
+++  // Increment by 1
 -   // Subtraction
+--  // Decrement by 1
 *   // Multiplication
 /   // Division
 %   // Modulus
