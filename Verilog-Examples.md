@@ -182,6 +182,8 @@ typedef enum [x:y] {<e>} <name>; // Enum with specified range
 ~| // Bitwise nor
 ^  // Bitwise xor
 ~^ // Bitwise xnor
+<< // Bitwise left shift (<expr> << <expr>)
+>> // Bitwise right shift (<expr> >> <expr>)
 ```
 ## Assignment Operators
 ```
