@@ -166,12 +166,14 @@ typedef enum [x:y] {<e>} <name>; // Enum with specified range
 ```
 ## Arithmetic Operators
 ```
-+  // Addition
--  // Subtraction
-*  // Multiplication
-/  // Division
-%  // Modulus
-** // Exponentiation
++   // Addition
+-   // Subtraction
+*   // Multiplication
+/   // Division
+%   // Modulus
+**  // Exponentiation
+<<< // Arithmetic left shift (<expr> <<< <expr>), fills by type
+>>> // Arithmetic right shift (<expr> >>> <expr>), fills by type
 ```
 ## Bitwise Operators
 ```
@@ -182,8 +184,8 @@ typedef enum [x:y] {<e>} <name>; // Enum with specified range
 ~| // Bitwise nor
 ^  // Bitwise xor
 ~^ // Bitwise xnor
-<< // Bitwise left shift (<expr> << <expr>)
->> // Bitwise right shift (<expr> >> <expr>)
+<< // Bitwise left shift (<expr> << <expr>), fills with 0
+>> // Bitwise right shift (<expr> >> <expr>), fills with 0
 ```
 ## Assignment Operators
 ```
