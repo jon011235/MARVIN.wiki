@@ -70,4 +70,4 @@
         * usb
     * qsys (Platform designer files)
     * quartus (Quartus files)
-    * modelsim (Modelsim file)
+    * modelsim (Modelsim files)
