@@ -126,10 +126,10 @@ z // What the actual f*ck
 ```
 ## Logical radix
 ```
-d46 D23 // Decimal
-hFA HAE // Hexadecimal
-o17 O77 // Octal
-b10 b01 // Binary
+'d46 'D23 // Decimal
+'hFA 'HAE // Hexadecimal
+'o17 'O77 // Octal
+'b10 'b01 // Binary
 ```
 ## Length
 ```
