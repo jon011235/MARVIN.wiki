@@ -6,29 +6,30 @@
 ## Module
 ```
 module <name> #(
-    <parameters>
+    <params>
 )(
     <ports>
 );
-    <constant-parameters>
-    <registers/wires>
-    <instances>
-    <processes>
-    <assignents>
+    <params>
+    <regs>
+    <wires>
+    <ints>
+    <proc>
+    <ass>
 endmodule
 ```
 ## Ports
 ```
-input <name1>,                // Input
-input [x:y] <name2>, <name3>, // Multiple array "x downto y" inputs
-inout reg <name4>,            // Simultaneus in- and output register
-output <name4>                // Output
+input <name>,               // Input
+input [x:y] <name>, <name>, // Multiple array "x downto y" inputs
+inout reg <name>,           // Simultaneus in- and output register
+output <name>               // Output
 ```
 ## Registers / Wires
 ```
-reg <type> <name1>, <name2>; // Registers (Save Data at end of clock cycle)
-wire <type> [x:y] <name3>;   // Wire "from x downto y" (Transmits data almost instantly)
-reg a = 0;                   // With initial value this time (mostly for sim)
+reg <type> <name>, <name>; // Registers (Save Data at end of clock cycle)
+wire <type> [x:y] <name>;  // Wire "from x downto y" (Transmits data almost instantly)
+reg a = 0;                 // With initial value this time (mostly for sim)
 ```
 ## Parameters aka Generics & Constants
 ```
@@ -39,11 +40,9 @@ localparam <type> <name> = <value>; // Constant inside module (can be computed f
 ## Instantionation
 ```
 <module> #(
-    <parameter-ass1>,
-    <parameter-ass2>
+    <params> // sep by ","
 ) <instance> (
-    <port-ass1>,
-    <port-ass2>
+    <ports>  // seq by ","
 );
 ```
 ## Assignments
@@ -81,11 +80,11 @@ b10 b01 // Binary
 ### Types why is this a subcategory
 ```
 // Can be interpreted by totally not stupid compiler that will totally not produce untraceable errors
-real    // Nocom
-string  // Nocom
+real
+string
 time    // For simulations
 event   // Complex (probably represents change of value of sensitivity list connections or the sensitivity list itself)
-integer // Nocom
+integer
 ```
 ## Processes
 ### Always @
@@ -99,64 +98,65 @@ initial begin
     <stmts>
 end
 ```
-### Conditions
-#### If
-```
-if (<condition1>) begin
-    <code1>
-end else if (<condition>) begin
-    <code2>
-end else begin
-    <code3>
-end
-```
-#### Switch / Case
-```
-case (<expr>)
-    <value1> : begin
-        <code1>
-    end
-    <value2> : begin
-        <code2>
-    end
-    default : begin
-        <code3>
-    end
-endcase
-```
-```
-case (sel)
-    2'bxz : out = a;
-    2'bzx : out = b;
-    2'bxx : out = c;
-    default : out = 0;
-endcase
-```
-#### Clock
+### Clock
 ```
 posedge clk // Rising edge of clock
 negedge clk // Falling edge o clock
 posedge rst // Rising edge of reset
 ```
+### Conditions
+#### If
+```
+if (<condition1>) begin
+    <stmts>
+end else if (<condition>) begin
+    <stmts>
+end else begin
+    <stmts>
+end
+```
+#### Switch / Case
+```
+case (<expr>)
+    <value> : begin
+        <stmts>
+    end
+    <value> : begin
+        <stmts>
+    end
+    default : begin
+        <stmts>
+    end
+endcase
+```
+```
+case (<expr>)
+    2'bxz : <expr>;
+    2'bzx : <expr>;
+    2'bxx : <expr>;
+    default : <expr>;
+endcase
+```
 ## Assignments
 ### Assign all indices
 ```
-assign x = '1;        // Assign all indexes to logical one
+assign x = '1;        // Assign all indexes to logical one (works with logic zero too
 assign x = 25'd69;    // lol
 assign x = a ? b : c; // Best of them all: Assign a if b (condition) else assign c to x
 ```
 ## Package
 ```
 package <name>
-    <parameters>
-    <functions?>
+    <params>
+    <funcs?>
     <types>
 endpackage
 ```
 ## Type
 ```
-typedef logic [x:y] <name1>;             // Arrays
-typedef enum state {<e1>, <e2>} <name2>; // For united states machines
-typedef enum {<e1>, <e2>} <name3>;       // Not a state enum bruh
-typedef enum [x:y] {<e1>, <e2>} <name4>; // Enum with specified range
+// Elements separated by ","
+typedef logic [x:y] <name>;      // Arrays
+typedef enum state {<e>} <name>; // For united states machines
+typedef enum {<e>} <name>;       // Not a state enum bruh
+typedef enum [x:y] {<e>} <name>; // Enum with specified range
 ```
