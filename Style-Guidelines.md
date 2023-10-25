@@ -1,12 +1,13 @@
 ## Header
+[Discussion here](https://github.com/jon011235/MARVIN/issues/8)
 ```
 /*
     Project:    MARVIN
     Sector:     RAM/VGA/CPU/USB/etc.
     Entity:     
-    Descr.:     
+    Summary:    
     Authors:    
-(barrier -> ?) ----- */
+*/
 ```
 ## Code formatting
 ### Indentation
