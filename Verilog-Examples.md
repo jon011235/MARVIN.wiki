@@ -223,6 +223,7 @@ $display // Output to console
 $finish  // Shut down simulation
 $stop    // Suspend sim in interactive mode, in 0 for minimal info, 2 for max
 $time    // Output sim time
+#<expr>  // Wait (delay) operator delays by <expr> time
 ```
 ## Declaration
 ```
