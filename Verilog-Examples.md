@@ -200,8 +200,8 @@ typedef enum [x:y] {<e>} <name>; // Enum with specified range
 <=  // Smaller than or equal to
 ==  // Logical equality
 !=  // Logical equality
-=== // Case equality
-!== // Case inequality
+=== // Case equality (includes x, z, recommend sim only)
+!== // Case inequality (includes x, z, recommend sim only)
 ```
 # Packages
 ```
