@@ -17,7 +17,7 @@
 *   ```
     <code> // <comment>
     ```
-* Only for very large comments
+* Only for long comments and comments that cover several lines of code
     ```
     // <comment>
     <code>
