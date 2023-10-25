@@ -38,6 +38,7 @@ parameter <type> <name> = <value>;  // Constant
 localparam <type> <name> = <value>; // Constant inside module (can be computed from generics)
 ```
 ## Instantiation
+### Syntax
 ```
 // Ports & params separated by ","
 <module> #(
@@ -46,10 +47,68 @@ localparam <type> <name> = <value>; // Constant inside module (can be computed f
     <ports>
 );
 ```
-## Assignments
+### Port and Parameter assignments
 ```
 .<port>(<connection/value>)
 .<parameter(<connection/value>)
+```
+## Processes
+### Always @
+```
+always @ (<condition>) <actions>
+```
+### Intitial (Sim only!)
+```
+initial <stmt>
+initial begin
+    <stmts>
+end
+```
+### Clock
+```
+posedge clk // Rising edge of clock
+negedge clk // Falling edge o clock
+posedge rst // Rising edge of reset
+```
+### Conditions
+#### If
+```
+if (<condition1>) begin
+    <stmts>
+end else if (<condition>) begin
+    <stmts>
+end else begin
+    <stmts>
+end
+```
+#### Switch / Case
+```
+case (<expr>)
+    <value> : begin
+        <stmts>
+    end
+    <value> : begin
+        <stmts>
+    end
+    default : begin
+        <stmts>
+    end
+endcase
+```
+```
+case (<expr>)
+    2'bxz : <expr>;
+    2'bzx : <expr>;
+    2'bxx : <expr>;
+    default : <expr>;
+endcase
+```
+## Assignments
+### Assign all indices
+```
+assign x = '1;        // Assign whole vector to logical one (zero works too)
+assign x = 25'd69;
+assign x = a ? b : c; // Assign a if b (condition) else assign c to x
 ```
 # Values
 ## Interpreted Types
@@ -98,65 +157,7 @@ typedef enum state {<e>} <name>; // For united states machines
 typedef enum {<e>} <name>;       // Not a state enum bruh
 typedef enum [x:y] {<e>} <name>; // Enum with specified range
 ```
-# Processes
-## Always @
-```
-always @ (<condition>) <actions>
-```
-## Intitial (Sim only!)
-```
-initial <stmt>
-initial begin
-    <stmts>
-end
-```
-## Clock
-```
-posedge clk // Rising edge of clock
-negedge clk // Falling edge o clock
-posedge rst // Rising edge of reset
-```
-## Conditions
-### If
-```
-if (<condition1>) begin
-    <stmts>
-end else if (<condition>) begin
-    <stmts>
-end else begin
-    <stmts>
-end
-```
-### Switch / Case
-```
-case (<expr>)
-    <value> : begin
-        <stmts>
-    end
-    <value> : begin
-        <stmts>
-    end
-    default : begin
-        <stmts>
-    end
-endcase
-```
-```
-case (<expr>)
-    2'bxz : <expr>;
-    2'bzx : <expr>;
-    2'bxx : <expr>;
-    default : <expr>;
-endcase
-```
-# Assignments
-## Assign all indices
-```
-assign x = '1;        // Assign whole vector to logical one (zero works too)
-assign x = 25'd69;
-assign x = a ? b : c; // Assign a if b (condition) else assign c to x
-```
-## Package
+# Packages
 ```
 package <name>
     <params>
@@ -164,9 +165,9 @@ package <name>
     <types>
 endpackage
 ```
-## Functions
-### Builtin
-#### Math
+# Functions
+## Builtin
+### Math
 ```
 $sin // Sinus
 $cos // Cosinus
@@ -174,14 +175,14 @@ $tan // Tangens
 $ln  // Natural logarithm
 $pow // Power function
 ```
-#### System (Sim only!)
+### System (Sim only!)
 ```
 $display // Output to console 
 $finish  // Shut down simulation
 $stop    // Suspend sim in interactive mode, in 0 for minimal info, 2 for max
 $time    // Output sim time
 ```
-### Declaration
+## Declaration
 ```
 function <return> <name> (<input>);
     begin
