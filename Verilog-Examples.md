@@ -141,9 +141,9 @@ endcase
 ## Assignments
 ### Assign all indices
 ```
-assign x = '1;        // Assign all indexes to logical one (works with logic zero too
-assign x = 25'd69;    // lol
-assign x = a ? b : c; // Best of them all: Assign a if b (condition) else assign c to x
+assign x = '1;        // Assign whole vector to logical one (zero works too)
+assign x = 25'd69;
+assign x = a ? b : c; // Assign a if b (condition) else assign c to x
 ```
 ## Package
 ```
@@ -160,4 +160,29 @@ typedef logic [x:y] <name>;      // Arrays
 typedef enum state {<e>} <name>; // For united states machines
 typedef enum {<e>} <name>;       // Not a state enum bruh
 typedef enum [x:y] {<e>} <name>; // Enum with specified range
+```
+## Functions
+### Builtin
+#### Math
+```
+$sin // Sinus
+$cos // Cosinus
+$tan // Tangens
+$ln  // Natural logarithm
+$pow // Power function
+```
+#### System (Sim only!)
+```
+$display // Output to console 
+$finish  // Shut down simulation
+$stop    // Suspend sim in interactive mode, in 0 for minimal info, 2 for max
+$time    // Output sim time
+```
+### Declaration
+```
+function <return> <name> (<input>);
+    begin
+        <stmts>
+    end
+endfunction
 ```
