@@ -115,7 +115,7 @@ endcase
 ```
 assign x = '1;        // Assign whole vector to logical one (zero works too)
 assign x = 25'd69;
-assign x = a ? b : c; // Assign a if b (condition) else assign c to x
+assign x = (a ? b : c); // Assign a if b (condition) else assign c to x
 ```
 # Values
 ## Interpreted Types
