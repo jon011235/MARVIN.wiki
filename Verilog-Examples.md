@@ -37,7 +37,7 @@ parameter <type> <name>;            // Generic (in port definition)
 parameter <type> <name> = <value>;  // Constant
 localparam <type> <name> = <value>; // Constant inside module (can be computed from generics)
 ```
-## Instantionation
+## Instantiation
 ```
 <module> #(
     <params> // sep by ","
