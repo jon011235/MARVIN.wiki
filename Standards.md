@@ -5,3 +5,4 @@
 * Vectors [x:y] "from x downto y" (x >= y)
 * Short forms for reset 🠖 rst, clock 🠖 clk, reference 🠖 ref
 * Types only if necessary
+* Lowactive is represented in variable name by underscore "_" caharacter at the end, not use "_n"
