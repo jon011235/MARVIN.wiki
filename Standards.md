@@ -35,7 +35,7 @@
 # Folder structure (**alpha**)
 * Project
     * src (saucecode)
-        * _tl-module_
+        * _toplevel_
         * utils (utility modules (can be used anywhere), specialized modules 🠗)
         * vga
         * cpu
