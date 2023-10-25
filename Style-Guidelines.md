@@ -35,7 +35,7 @@
 #### Multi-line comments
 *   ```
     /*
-    <comment>
+        <comment>
     */
     <code>
     ```
