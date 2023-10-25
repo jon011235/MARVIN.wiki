@@ -1,9 +1,9 @@
-## File ending
+# File ending
 ```
 .v  // Verilog 2001 standard
 .sv // SystemVerilog 2006 standard ❰ We us dis
 ```
-## Module
+# Module
 ```
 module <name> #(
     <params>
@@ -51,62 +51,73 @@ localparam <type> <name> = <value>; // Constant inside module (can be computed f
 .<port>(<connection/value>)
 .<parameter(<connection/value>)
 ```
-## Logical values
+# Values
+## Interpreted Types
+```
+-7 46 123      // Integer
+1.3 0.2 3e-5   // Real
+"Hello kitty!" // String
+```
+## Logical Values
 ```
 0 // Logical zero
 1 // Logical one
 x // Unknown/undefined
 z // What the actual f*ck
 ```
-## Types (interpreted from values)
-### Values and their types
-```
--7 46 123      // Integer
-1.3 0.2 3e-5   // Real
-"Hello kitty!" // String
-```
-### Logical radix
+## Logical radix
 ```
 d46 D23 // Decimal
 hFA HAE // Hexadecimal
 o17 O77 // Octal
 b10 b01 // Binary
 ```
-### Length
+## Length
 ```
-32'd46      // 32 bit filled with (one!) decimal 46
-8'b10101010 // "10101010" in binary as 8 bit-value
-18'o777777  // 18 bits of ones from octal code
+<bitlen>'<format><value>
+32'd46                   // 32 bit filled with (one!) decimal 46
+8'b10101010              // "10101010" in binary as 8 bit-value
+18'o777777               // 18 bits of ones from octal code
 ```
-### Types why is this a subcategory
+# Types
+## Builtin Types
 ```
 // Can be interpreted by totally not stupid compiler that will totally not produce untraceable errors
+logic   // Standard logic
 real
 string
 time    // For simulations
 event   // Complex (probably represents change of value of sens list connections / sens list itself)
 integer
 ```
-## Processes
-### Always @
+## Custom Types
+```
+// Elements separated by ","
+typedef logic [x:y] <name>;      // Arrays
+typedef enum state {<e>} <name>; // For united states machines
+typedef enum {<e>} <name>;       // Not a state enum bruh
+typedef enum [x:y] {<e>} <name>; // Enum with specified range
+```
+# Processes
+## Always @
 ```
 always @ (<condition>) <actions>
 ```
-### Intitial (Sim only!)
+## Intitial (Sim only!)
 ```
 initial <stmt>
 initial begin
     <stmts>
 end
 ```
-### Clock
+## Clock
 ```
 posedge clk // Rising edge of clock
 negedge clk // Falling edge o clock
 posedge rst // Rising edge of reset
 ```
-### Conditions
-#### If
+## Conditions
+### If
 ```
 if (<condition1>) begin
     <stmts>
@@ -116,7 +127,7 @@ end else begin
     <stmts>
 end
 ```
-#### Switch / Case
+### Switch / Case
 ```
 case (<expr>)
     <value> : begin
@@ -138,8 +149,8 @@ case (<expr>)
     default : <expr>;
 endcase
 ```
-## Assignments
-### Assign all indices
+# Assignments
+## Assign all indices
 ```
 assign x = '1;        // Assign whole vector to logical one (zero works too)
 assign x = 25'd69;
@@ -152,14 +163,6 @@ package <name>
     <funcs?>
     <types>
 endpackage
-```
-## Type
-```
-// Elements separated by ","
-typedef logic [x:y] <name>;      // Arrays
-typedef enum state {<e>} <name>; // For united states machines
-typedef enum {<e>} <name>;       // Not a state enum bruh
-typedef enum [x:y] {<e>} <name>; // Enum with specified range
 ```
 ## Functions
 ### Builtin
