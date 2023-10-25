@@ -1,7 +1,7 @@
 ## File ending
 ```
 .v  // Verilog 2001 standard
-.sv // SystemVerilog 2006 standard
+.sv // SystemVerilog 2006 standard ❰ We us dis
 ```
 ## Module
 ```
