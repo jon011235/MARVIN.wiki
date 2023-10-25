@@ -6,3 +6,4 @@
 * Short forms for reset 🠖 rst, clock 🠖 clk, reference 🠖 ref
 * Types only if necessary
 * Lowactive is represented in variable name by underscore "_" caharacter at the end, not use "_n"
+* "begin" always at end of first line of block, not at begin of second line
