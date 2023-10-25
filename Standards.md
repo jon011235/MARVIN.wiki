@@ -3,4 +3,5 @@
 * Syntactic indentation
 * Variable names "<mod>_<port>" in instantiation and just "<port>" inside module
 * Vectors [x:y] "from x downto y" (x >= y)
-* Abkürzungen für reset 🠖 rst und clock 🠖 clk
+* Short forms for reset 🠖 rst, clock 🠖 clk, reference 🠖 ref
+* Types only if necessary
