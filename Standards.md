@@ -12,7 +12,7 @@
 *   Parameters
 #### What not to comment (examples)
 *   Standard ports (e.g. clk, rst, etc.)
-*   Every single step of a procedure (only comment important steps and also group their descriptions)
+*   Every single step of a procedure (only comment important steps and group similar steps' descriptions)
 #### Single-line comments
 *   ```
     <code> // <comment>
