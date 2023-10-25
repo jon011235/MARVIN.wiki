@@ -84,7 +84,7 @@ b10 b01 // Binary
 real
 string
 time    // For simulations
-event   // Complex (probably represents change of value of sensitivity list connections or the sensitivity list itself)
+event   // Complex (probably represents change of value of sens list connections / sens list itself)
 integer
 ```
 ## Processes
