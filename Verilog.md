@@ -3,6 +3,13 @@
 .v  // Verilog 2001 standard
 .sv // SystemVerilog 2006 standard, forces some tools to use newer standards
 ```
+# Comments
+```
+// Single line comment
+/*
+    Multi-line commment
+*/
+```
 # Module
 ```
 module <name> #(
