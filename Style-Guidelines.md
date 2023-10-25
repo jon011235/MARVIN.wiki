@@ -67,6 +67,8 @@
 * **Vectors** [x:y] "from x downto y" (x >= y)
 ## Types
 * **Types** only if necessary
+## Values
+* Small letters (b,o,d,h) for representation, not in caps
 # Folder structure (**alpha**)
 * Project
     * src (saucecode)
