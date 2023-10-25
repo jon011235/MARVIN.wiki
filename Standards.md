@@ -1,9 +1,34 @@
 # Coding Style
-## Syntactical code formatting
+## Code formatting
 ### Indentation
 * Syntactic **indentation**
 ### Code blocks
 * "**begin**" always at end of first line of block, not at begin of second line
+### Comments
+#### What to comment (examples)
+*   Ports and parameters
+*   Process purpose and procedure
+*   Custom types
+*   Parameters
+#### What not to comment (examples)
+*   Standard ports (e.g. clk, rst, etc.)
+*   Every single step of a procedure (only comment important steps and also group their descriptions)
+#### Single-line comments
+*   ```
+    <code> // <comment>
+    ```
+* Only for very large comments
+    ```
+    // <comment>
+    <code>
+    ```
+#### Multi-line comments
+*   ```
+    /*
+    <comment>
+    */
+    <code>
+    ```
 ### Module structure (guideline only, can be reordered for better organization)
 1. parameters
 2. ports
