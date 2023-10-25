@@ -2,7 +2,7 @@ Currently discussed by [this issue](https://github.com/jon011235/MARVIN/issues/8
 
 ## The Coding style of the MARVIN project
 
-Reset Signal name: reset
+Reset Signal name: rst
 
 File header:
 ```
