@@ -215,11 +215,12 @@ endpackage
 ## Builtin
 ### Math
 ```
-$sin // Sinus
-$cos // Cosinus
-$tan // Tangens
-$ln  // Natural logarithm
-$pow // Power function
+$sin   // Sinus
+$cos   // Cosinus
+$tan   // Tangens
+$ln    // Natural logarithm
+$clog2 // Logarithm base 2
+$pow   // Power function
 ```
 ### System (Sim only!)
 ```
