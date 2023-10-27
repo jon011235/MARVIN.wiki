@@ -1,5 +1,4 @@
 ## Header
-[Discussion here](https://github.com/jon011235/MARVIN/issues/8)
 ```
 /*
     Project:    MARVIN
