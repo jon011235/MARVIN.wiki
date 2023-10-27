@@ -10,6 +10,7 @@ with
     * Run installer
     * Configure (Tools > Options)
         * Preffered text editor > custom > `code --goto %f:%l`
+* Questa*-Intel® FPGAs Standard Edition Software Version 22.1.2 ([Download](https://www.intel.com/content/www/us/en/software-kit/785113/questa-intel-fpgas-standard-edition-software-version-22-1-2.html))
 * HTerm
 
 ## Code
