@@ -64,7 +64,7 @@
 ### Capitalization
 * Everything **small**, **constants** in **caps**
 ### Lowactivity
-* **Lowactivity** is represented in variable name by underscore "_" caharacter at the end, not use "_n"
+* **Lowactivity** is represented in variable name by underscore "_" caharacter at the end, do not use "_n"
 ## Vector ranges
 * **Vectors** [x:y] "from x downto y" (x >= y)
 ## Types
