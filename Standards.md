@@ -6,12 +6,18 @@ with
 
 ## Toolchain
 * Intel® Quartus® Prime Lite Edition Design Software ([Download](https://www.intel.com/content/www/us/en/products/details/fpga/development-tools/quartus-prime/resource.html))
-    * Download
+    * Download Lite Edition newest Version for correct OS
     * Run installer
     * Configure (Tools > Options)
         * Preffered text editor > custom > `code --goto %f:%l`
-* Questa*-Intel® FPGAs Standard Edition Software Version 22.1.2 ([Download](https://www.intel.com/content/www/us/en/software-kit/785113/questa-intel-fpgas-standard-edition-software-version-22-1-2.html))
+* ModelSim-Intel® FPGAs Standard Edition Software ([Download](https://www.intel.com/content/www/us/en/software-kit/750368/modelsim-intel-fpgas-standard-edition-software-version-18-1.html))
+    * Download for correct OS
+    * Run installer
+    * Choose starter edition (no license required)
+* Note: ModelSim is not included in Quartus since version 22. Will be replaced with QuestaSim once officially released
 * HTerm
+* VSCode (Visual Studio Code)
+    * [Verilog-HDL/SystemVerilog/Bluespec SystemVerilog](https://marketplace.visualstudio.com/items?itemName=mshr-h.VerilogHDL) plugin by [Masahiro Hiramori](https://marketplace.visualstudio.com/publishers/mshr-h)
 
 ## Code
 * SystemVerilog 2006 Standard
