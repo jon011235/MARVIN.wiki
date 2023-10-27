@@ -10,7 +10,7 @@ with
     * Run installer
     * Configure (Tools > Options)
         * Preffered text editor > custom > `code --goto %f:%l`
-* ModelSim-Intel® FPGAs Standard Edition Software ([Download](https://www.intel.com/content/www/us/en/software-kit/750368/modelsim-intel-fpgas-standard-edition-software-version-18-1.html))
+* ModelSim-Intel® FPGAs Standard Edition Software ([Download](https://www.intel.com/content/www/us/en/software-kit/750666/modelsim-intel-fpgas-standard-edition-software-version-20-1-1.html?))
     * Download for correct OS
     * Run installer
     * Choose starter edition (no license required)
