@@ -8,6 +8,8 @@
     Authors:    
 */
 ```
+## Merging
+* Use squashing whenever possible
 ## Code formatting
 ### Indentation
 * Syntactic **indentation**
