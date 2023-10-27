@@ -11,6 +11,7 @@
 ## Code formatting
 ### Indentation
 * Syntactic **indentation**
+* 1 tab = 4 space characters
 ### Code blocks
 * "**begin**" always at end of first line of block, not at begin of second line
 ### Comments
