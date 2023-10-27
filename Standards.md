@@ -8,7 +8,7 @@ with
 * Intel® Quartus® Prime Lite Edition Design Software ([Download](https://www.intel.com/content/www/us/en/products/details/fpga/development-tools/quartus-prime/resource.html))
     * Download
     * Run installer
-    * Configure (Tools > Options
+    * Configure (Tools > Options)
         * Preffered text editor > custom > `code --goto %f:%l`
 * HTerm
 
