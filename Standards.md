@@ -5,12 +5,13 @@ with
 * Altera® **MAX** 10 `10M50DAF484C7G` FPGA
 
 ## Toolchain
-* Intel® Quartus® Prime Lite Edition Design Software ([Download](https://www.intel.com/content/www/us/en/products/details/fpga/development-tools/quartus-prime/resource.html))
+* Intel® Quartus® Prime Lite Edition Design Software ([Download](https://www.intel.com/content/www/us/en/products/details/fpga/development-tools/quartus-prime/resource.html)) Project using version 22.1.2
     * Download Lite Edition newest Version for correct OS
     * Run installer
     * Configure (Tools > Options)
-        * Preffered text editor > custom > `code --goto %f:%l`
-* ModelSim-Intel® FPGAs Standard Edition Software ([Download](https://www.intel.com/content/www/us/en/software-kit/750666/modelsim-intel-fpgas-standard-edition-software-version-20-1-1.html?))
+        * EDA-Tools add Modelsim directory containing binaries
+        * Preferred text editor > custom > `code --goto %f:%l`
+* ModelSim-Intel® FPGAs Standard Edition Software ([Download](https://www.intel.com/content/www/us/en/software-kit/750666/modelsim-intel-fpgas-standard-edition-software-version-20-1-1.html?)) Project using version 20.1.1.720
     * Download for correct OS
     * Run installer
     * Choose starter edition (no license required)
