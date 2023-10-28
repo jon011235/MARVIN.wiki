@@ -5,6 +5,7 @@
     Sector:     RAM/VGA/CPU/USB/TOP/UTIL/etc.
     Summary:    
     Authors:    
+    Device:     (Optional)
 */
 ```
 ## Merging
