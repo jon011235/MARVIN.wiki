@@ -2,8 +2,7 @@
 ```
 /*
     Project:    MARVIN
-    Sector:     RAM/VGA/CPU/USB/TOP/etc.
-    Entity:     
+    Sector:     RAM/VGA/CPU/USB/TOP/UTIL/etc.
     Summary:    
     Authors:    
 */
