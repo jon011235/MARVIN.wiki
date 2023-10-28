@@ -1,5 +1,5 @@
 ## Development board
-* ter**asIC**® DE10-Lite Development Board ([Documentation](https://www.terasic.com.tw/cgi-bin/page/archive_download.pl?Language=China&No=1021&FID=a13a2782811152b477e60203d34b1baa))
+* ter**asIC**® DE10-Lite Development Board ([Resources](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&No=1021&PartNo=4))
 
 with
 * Altera® **MAX** 10 `10M50DAF484C7G` FPGA
