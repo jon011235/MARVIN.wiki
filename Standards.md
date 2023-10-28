@@ -5,7 +5,7 @@ with
 * Altera® **MAX** 10 `10M50DAF484C7G` FPGA
 
 ## Toolchain
-* Intel® Quartus® Prime Lite Edition Design Software ([Download](https://www.intel.com/content/www/us/en/products/details/fpga/development-tools/quartus-prime/resource.html)) Project using version 22.1.2
+* Intel® Quartus® Prime Lite Edition Design Software ([Download](https://www.intel.com/content/www/us/en/products/details/fpga/development-tools/quartus-prime/resource.html)) Project using version 22.1.1
     * Download Lite Edition newest Version for correct OS
     * Run installer
     * Configure (Tools > Options)
