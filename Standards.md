@@ -25,3 +25,6 @@ with
 
 ## MARVIN
 * 16-Bit System
+
+## VGA
+* [VESA and Industry Standards and Guidelines for Computer Display Monitor Timing (DMT) Version 1.0, Rev. 13](https://glenwing.github.io/docs/VESA-DMT-1.13.pdf)
