@@ -90,3 +90,7 @@
     * qsys (Platform designer files)
     * quartus (Quartus files)
     * modelsim (Modelsim files)
+# Verible Linter
+* File has to end with newline
+* One module or package per file
+* Entity name has to be equal to file name
