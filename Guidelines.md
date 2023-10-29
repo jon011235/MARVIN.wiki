@@ -73,17 +73,20 @@
 * **Types** only if necessary
 ## Values
 * Small letters (b,o,d,h) for representation, not in caps
-# Folder structure (**alpha**)
+# Folder structure
 * Project
     * src (saucecode)
         * _toplevel_
-        * utils (utility modules (can be used anywhere), specialized modules 🠗)
-        * vga
+        * utils (utility modules, can be used anywhere)
+        * com
+            * _vga_
+            * _uart_
+            * _i2c_
+            * usb
         * cpu
-            * cu
-            * alu
+            * _cu_
+            * _alu_
         * ram
-        * usb
     * qsys (Platform designer files)
     * quartus (Quartus files)
     * modelsim (Modelsim files)
