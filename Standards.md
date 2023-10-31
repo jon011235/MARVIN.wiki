@@ -21,7 +21,7 @@ with
     * [Verilog-HDL/SystemVerilog/Bluespec SystemVerilog](https://marketplace.visualstudio.com/items?itemName=mshr-h.VerilogHDL) plugin by [Masahiro Hiramori](https://marketplace.visualstudio.com/publishers/mshr-h)
 
 ## Code
-* SystemVerilog 2006 Standard
+* SystemVerilog 2005+ Standard
 
 ## MARVIN
 * 16-Bit System
