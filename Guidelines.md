@@ -2,7 +2,7 @@
 ```
 /*
     Project:    MARVIN
-    Sector:     RAM/COM/CPU/USB/TOP/UTIL/etc.
+    Sector:     RAM/COM/CPU/USB/TOP/UTILS/etc.
     Summary:    
     Authors:    
     Device:     (Optional)
