@@ -65,7 +65,7 @@
 * Everything **small**, **constants** in **caps**
 ### Lowactivity
 * **Lowactivity** is represented in variable name by underscore "_" character at the end, do not use "_n"
-### Rang and width parameter names
+### Range and width parameter names
 * Range and width parameters may use "\_" to point out it is being used for a width: \<NAME>\_ Using W, WIDTH, RANGE, etc. is not encouraged.
 ## Vector ranges
 * **Vectors** [x:y] "from x downto y" (x >= y)
